@@ -1,0 +1,30 @@
+# Rebuilds
+.proof-cache/
+.lake/
+build/
+*.olean
+*.olean.*
+*.ilean
+__pycache__/
+*.py[cod]
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Local settings
+.env
+.env.*
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.key
+*.pem
+*.pfx
+*.zip
